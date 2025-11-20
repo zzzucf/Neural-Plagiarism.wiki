@@ -15,11 +15,12 @@ Official Implementation of ICCV 2025 paper _"Attention to Neural Plagiarism: Dif
 }
 </pre>
 
+# Plagiarism Attack:
+
 _Example: plagiarize Elon Musk portrait_
 
 ![100 plagiarized images for Elon Musk](https://github.com/zzzucf/Neural-Plagiarism/blob/main/images/elon100.jpg)
 
-# Plagiarism Attack:
 ## For visible watemark, add large semantic alteration, 
 <pre>
 python optimize_latent_images_folder.py --target_folder YOUR_IMAGES_DIR_TO_BE_ATTACKED --gen_seed 0 --start 0 --end 1000 --gpu 0 --start_step 15 --k 25 45 --eps 10 --iters 10 --output_folder YOU_OUTPUT_DIR
