@@ -1,5 +1,7 @@
-# [Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!](https://openaccess.thecvf.com/content/ICCV2025/html/Zou_Attention_to_Neural_Plagiarism_Diffusion_Models_Can_Plagiarize_Your_Copyrighted_ICCV_2025_paper.html)
-Official Implementation of ICCV 2025 paper. [[ICCV Page](https://openaccess.thecvf.com/content/ICCV2025/html/Zou_Attention_to_Neural_Plagiarism_Diffusion_Models_Can_Plagiarize_Your_Copyrighted_ICCV_2025_paper.html)][[Poster](https://github.com/zzzucf/Neural-Plagiarism/blob/main/images/iccv25_poster_neural_plagiarism.png)]
+# Neural Plagiarism
+Official Implementation of ICCV 2025 paper _"Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!"_. 
+
+[[ICCV Page](https://openaccess.thecvf.com/content/ICCV2025/html/Zou_Attention_to_Neural_Plagiarism_Diffusion_Models_Can_Plagiarize_Your_Copyrighted_ICCV_2025_paper.html)][[Poster](https://github.com/zzzucf/Neural-Plagiarism/blob/main/images/iccv25_poster_neural_plagiarism.png)]
 
 _Example: plagiarize Elon Musk portrait_
 
